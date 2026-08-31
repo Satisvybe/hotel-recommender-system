@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/raw/
+models/*.joblib
+.env
+.venv
